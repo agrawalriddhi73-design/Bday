@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday 🎉</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #ffeef5;
+      text-align: center;
+      padding: 40px;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 400px;
+      margin: auto;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      border: none;
+      border-radius: 20px;
+      background: #ff7aa2;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .hidden {
+      display: none;
+    }
+    img {
+      width: 150px;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Happy Birthday 🎂</h1>
+    <p>I made this just for you 💗</p>
+
+    <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" alt="cute cat">
+
+    <p>Do you want to open your gift?</p>
+
+    <button onclick="openGift()">Yes 🎁</button>
+    <button onclick="nope()">No 😤</button>
+
+    <div id="gift" class="hidden">
+      <h2>Surpriseeee ✨</h2>
+      <p>You’re genuinely one of my favorite people, and I hope today makes you smile a lot 🥺💞</p>
+      <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif">
+    </div>
+  </div>
+
+  <script>
+    function openGift() {
+      document.getElementById("gift").style.display = "block";
+    }
+    function nope() {
+      alert("Wrong answer 😌 go click YES");
+    }
+  </script>
+
+</body>
+</html>
